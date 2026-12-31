@@ -25,6 +25,7 @@ p{margin:0 0 14px;max-width:66ch}
 .toestel img{display:block;width:100%;height:auto;margin-top:-20px}
 .licht{background:var(--wit)}.donker{background:var(--marine);color:var(--wit)}.donker a{color:var(--wit)}
 .drie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,48px)}
+.vier{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.6vw,36px)}
 .cijfer{display:grid;place-items:center;width:84px;height:84px;margin-bottom:16px;border:8px solid #A3CB5B;border-radius:50%;background:var(--wit);font-size:25px;font-weight:800}
 .cijfer svg{width:38px;height:38px;fill:none;stroke:var(--marine);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .cijfer.g{border-color:var(--blauw)}
@@ -39,4 +40,5 @@ footer p{margin:0 0 6px}
 .tekstblad h1{font-size:clamp(31px,4.6vw,42px);margin-bottom:6px}
 .tekstblad h2{font-size:23px;margin:34px 0 10px}
 .kort{margin:24px 0;padding:20px 22px;border-radius:20px;background:var(--wit)}.kort p:last-child{margin:0}
+@media(max-width:1000px){.vier{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.held .in,.drie,.twee{grid-template-columns:minmax(0,1fr)}.held .tekst{padding-bottom:0}.toestel{height:400px}}
